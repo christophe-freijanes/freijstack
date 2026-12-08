@@ -1,1 +1,38 @@
-{"seen":[],"items":[]}
+{
+  "seen": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+    "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+    "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/"
+  ],
+  "items": [
+    {
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "date": "2026-12-07",
+      "source": "AWS News",
+      "category": "AIOps"
+    },
+    {
+      "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+      "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+      "date": "2026-12-07",
+      "source": "AWS Security",
+      "category": "AWS"
+    },
+    {
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "date": "2026-12-07",
+      "source": "AWS News",
+      "category": "AIOps"
+    },
+    {
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "date": "2026-12-07",
+      "source": "AWS Security",
+      "category": "AWS"
+    }
+  ]
+}
