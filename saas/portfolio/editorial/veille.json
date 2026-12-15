@@ -1,1 +1,38 @@
-{"seen":[],"items":[]}
+{
+  "seen": [
+    "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+    "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/"
+  ],
+  "items": [
+    {
+      "title": "The platform must account for what its agents do",
+      "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+      "date": "2026-12-15",
+      "source": "CNCF",
+      "category": "AIOps"
+    },
+    {
+      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+      "date": "2026-12-14",
+      "source": "AWS News",
+      "category": "AWS"
+    },
+    {
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "date": "2026-12-14",
+      "source": "AWS Security",
+      "category": "AWS"
+    },
+    {
+      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+      "date": "2026-12-14",
+      "source": "AWS News",
+      "category": "AIOps"
+    }
+  ]
+}
