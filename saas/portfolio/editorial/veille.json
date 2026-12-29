@@ -1,1 +1,38 @@
-{"seen":[],"items":[]}
+{
+  "seen": [
+    "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+    "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/"
+  ],
+  "items": [
+    {
+      "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+      "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+      "date": "2026-12-29",
+      "source": "CNCF",
+      "category": "AIOps"
+    },
+    {
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "date": "2026-12-28",
+      "source": "AWS News",
+      "category": "AIOps"
+    },
+    {
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "date": "2026-12-28",
+      "source": "AWS News",
+      "category": "AWS"
+    },
+    {
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+      "date": "2026-12-25",
+      "source": "CNCF",
+      "category": "SRE"
+    }
+  ]
+}
